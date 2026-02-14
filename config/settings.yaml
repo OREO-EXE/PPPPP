@@ -1,0 +1,18 @@
+
+system:
+  name: "EdgeSight AI"
+  version: "0.1.0"
+  debug: true
+
+vision:
+  model_path: "data/models/mobilenet_v2.tflite"
+  confidence_threshold: 0.6
+  camera_id: 0
+
+reasoning:
+  model_path: "data/models/phi4_quantized.gguf"
+  max_tokens: 128
+
+logging:
+  level: "INFO"
+  file_path: "data/logs/app.log"
